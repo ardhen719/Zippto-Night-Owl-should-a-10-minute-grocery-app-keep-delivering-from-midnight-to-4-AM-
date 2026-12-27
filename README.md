@@ -1,0 +1,2 @@
+# Zippto-Night-Owl-should-a-10-minute-grocery-app-keep-delivering-from-midnight-to-4-AM-
+Should Zippto keep midnight-4 AM delivery? Cleaned 340K order rows and analysed margins and a free-delivery A/B test. Nights lose Rs 21.52 per order, and the fee-waiver lift faded from 37% to 0% in 8 weeks. Recommends charging Rs 25 and a 4-week trial with fewer stores in two cities. Includes SQL, Python, Streamlit dashboard and CFO memo.
