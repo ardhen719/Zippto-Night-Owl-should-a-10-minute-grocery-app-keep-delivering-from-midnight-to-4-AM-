@@ -1,0 +1,10 @@
+check,rows,fix
+Raw rows,340249,starting point
+UTC timestamps (legacy_pos),102224,+05:30 to IST
+Non-standard city text,102359,mapped to 4 cities
+Duplicate rows,3702,"one row per (order_id, status)"
+Rows after dedup,336547,
+Test rows (after dedup),900,removed
+Refund rows,10005,linked to original order
+Cancelled rows,8661,excluded
+Delivered orders (final),316981,
